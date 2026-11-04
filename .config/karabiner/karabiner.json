@@ -15,7 +15,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -32,7 +35,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -49,7 +55,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -66,7 +75,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -114,7 +126,12 @@
                     "value": 2
                   }
                 ],
-                "from": { "key_code": "h" },
+                "from": {
+                  "key_code": "h",
+                  "modifiers": {
+                    "optional": ["any"]
+                  }
+                },
                 "to": [{ "key_code": "left_arrow" }],
                 "type": "basic"
               },
@@ -126,7 +143,12 @@
                     "value": 2
                   }
                 ],
-                "from": { "key_code": "j" },
+                "from": {
+                  "key_code": "j",
+                  "modifiers": {
+                    "optional": ["any"]
+                  }
+                },
                 "to": [{ "key_code": "down_arrow" }],
                 "type": "basic"
               },
@@ -138,7 +160,12 @@
                     "value": 2
                   }
                 ],
-                "from": { "key_code": "k" },
+                "from": {
+                  "key_code": "k",
+                  "modifiers": {
+                    "optional": ["any"]
+                  }
+                },
                 "to": [{ "key_code": "up_arrow" }],
                 "type": "basic"
               },
@@ -150,7 +177,12 @@
                     "value": 2
                   }
                 ],
-                "from": { "key_code": "l" },
+                "from": {
+                  "key_code": "l",
+                  "modifiers": {
+                    "optional": ["any"]
+                  }
+                },
                 "to": [{ "key_code": "right_arrow" }],
                 "type": "basic"
               }
@@ -228,7 +260,6 @@
                   "modifiers": { "optional": ["any"] }
                 },
                 "to": [
-                  { "key_code": "f18" },
                   {
                     "set_variable": {
                       "name": "num_layer",
@@ -244,7 +275,6 @@
                     }
                   }
                 ],
-                "to_if_alone": [{ "key_code": "f18" }],
                 "type": "basic"
               }
             ]
@@ -682,7 +712,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -699,7 +732,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -716,7 +752,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -733,7 +772,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -780,7 +822,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -797,7 +842,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -814,7 +862,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],
@@ -831,7 +882,10 @@
               {
                 "conditions": [
                   {
-                    "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"],
+                    "bundle_identifiers": [
+                      "^com\\.mitchellh\\.ghostty$",
+                      "^com\\.superlogical\\.rex$"
+                    ],
                     "type": "frontmost_application_unless"
                   }
                 ],

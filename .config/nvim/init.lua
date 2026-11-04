@@ -60,6 +60,8 @@ vim.o.confirm = true
 vim.o.undofile = true
 vim.o.undodir = vim.fn.stdpath("state") .. "/undo"
 
+vim.opt.signcolumn = "yes"
+
 require("lazy").setup({
 	{
 		"neovim/nvim-lspconfig",
@@ -246,6 +248,7 @@ require("lazy").setup({
 					java = { "google-java-format" },
 					tsx = { "prettierd" },
 					swift = { "swift_format" },
+					json = { "prettierd" },
 				},
 				format_after_save = {
 					lsp_fallback = true,
@@ -280,5 +283,47 @@ require("lazy").setup({
 		keys = {
 			{ "<leader>lg", "<cmd>LazyGit<cr>", desc = "LazyGit" },
 		},
+	},
+	{
+		"nvim-treesitter/nvim-treesitter-context",
+		dependencies = {
+			"nvim-treesitter/nvim-treesitter",
+		},
+		config = function()
+			require("treesitter-context").setup({
+				enable = true,
+				max_lines = 3,
+				mode = "topline",
+			})
+		end,
+	},
+	{
+		"kevinhwang91/nvim-ufo",
+		dependencies = {
+			"kevinhwang91/promise-async",
+		},
+		event = "VeryLazy",
+		config = function()
+			vim.o.foldcolumn = "0"
+			vim.o.foldlevel = 99
+			vim.o.foldlevelstart = 99
+			vim.o.foldenable = true
+
+			require("ufo").setup({
+				provider_selector = function()
+					return { "treesitter", "indent" }
+				end,
+			})
+
+			vim.keymap.set("n", "zR", require("ufo").openAllFolds)
+			vim.keymap.set("n", "zM", require("ufo").closeAllFolds)
+
+			vim.keymap.set("n", "zK", function()
+				local winid = require("ufo").peekFoldedLinesUnderCursor()
+				if not winid then
+					vim.lsp.buf.hover()
+				end
+			end, { desc = "Peek fold" })
+		end,
 	},
 })
