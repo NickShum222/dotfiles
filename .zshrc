@@ -52,6 +52,9 @@ alias ls="ls -lh --color=auto"
 
 alias pwd="pwd | pbcopy"
 
+alias mse='git --git-dir="$HOME/.git-dirs/mse-541.git" --work-tree="$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/Monkey Brain/100 University/MSE-541/Zettelkasten"'
+
+
 export JAVA_HOME=$(/usr/libexec/java_home -v 11)
 export PATH=$JAVA_HOME/bin:$PATH
 export NVM_DIR="$HOME/.nvm"

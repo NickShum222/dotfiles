@@ -199,4 +199,4 @@ run = 'move-node-to-workspace I'
 
 [[on-window-detected]]
 if.app-id = 'md.obsidian'
-run = 'move-node-to-workspace U'
+run = 'move-node-to-workspace E'
