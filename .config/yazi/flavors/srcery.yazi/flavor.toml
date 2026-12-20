@@ -1,0 +1,252 @@
+# vim:fileencoding=utf-8:foldmethod=marker
+
+# : Manager {{{
+
+[mgr]
+cwd = { fg = "#0AAEB3" }
+
+# Find
+find_keyword  = { fg = "#FBB829", bold = true, italic = true, underline = true }
+find_position = { fg = "#FF5C8F", bg = "reset", bold = true, italic = true }
+
+# Symlink
+symlink_target = { fg = "#2BE4D0", italic = true }
+
+# Marker
+marker_copied   = { fg = "#98BC37", bg = "#98BC37" }
+marker_cut      = { fg = "#F75341", bg = "#F75341" }
+marker_marked   = { fg = "#2BE4D0", bg = "#2BE4D0" }
+marker_selected = { fg = "#FBB829", bg = "#FBB829" }
+
+# Count
+count_copied   = { fg = "#121110", bg = "#98BC37" }
+count_cut      = { fg = "#121110", bg = "#F75341" }
+count_selected = { fg = "#121110", bg = "#FBB829" }
+
+# Border
+border_style = { fg = "#504D47" }
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+active   = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+inactive = { fg = "#C5B088", bg = "#262522" }
+
+# : }}}
+
+
+# : Mode {{{
+
+[mode]
+normal_main = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+normal_alt  = { fg = "#FCE8C3", bg = "#312F2C" }
+
+# Select mode
+select_main = { fg = "#121110", bg = "#0AAEB3", bold = true }
+select_alt  = { fg = "#FCE8C3", bg = "#45433E" }
+
+# Unset mode
+unset_main = { fg = "#FCE8C3", bg = "#F75341", bold = true }
+unset_alt  = { fg = "#121110", bg = "#917E6B" }
+
+# : }}}
+
+
+# : Indicator of hovered file {{{
+
+[indicator]
+parent  = { fg = "#FCE8C3", bg = "#3B3935" }
+current = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+preview = { underline = true }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+overall = { fg = "#FCE8C3" }
+
+# Permissions
+perm_sep   = { fg = "#917E6B" }
+perm_type  = { fg = "#519F50" }
+perm_read  = { fg = "#FBB829" }
+perm_write = { fg = "#EF2F27" }
+perm_exec  = { fg = "#0AAEB3" }
+
+# Progress
+progress_label  = { fg = "#FCE8C3", bold = true }
+progress_normal = { fg = "#519F50", bg = "#262522" }
+progress_error  = { fg = "#EF2F27", bg = "#262522" }
+
+# : }}}
+
+
+# : Which {{{
+
+[which]
+border          = { fg = "#917E6B" }
+cand            = { fg = "#2BE4D0" }
+rest            = { fg = "#917E6B" }
+desc            = { fg = "#FCE8C3" }
+separator_style = { fg = "#917E6B" }
+
+# : }}}
+
+
+# : Confirmation {{{
+
+[confirm]
+border  = { fg = "#917E6B" }
+title   = { fg = "#FBB829" }
+body    = { fg = "#FCE8C3" }
+list    = { fg = "#FCE8C3" }
+btn_yes = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+btn_no  = { fg = "#917E6B" }
+
+# : }}}
+
+
+# : Spotter {{{
+
+[spot]
+border   = { fg = "#917E6B" }
+title    = { fg = "#FBB829" }
+tbl_col  = { fg = "#2BE4D0" }
+tbl_cell = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "#98BC37" }
+title_warn  = { fg = "#FBB829" }
+title_error = { fg = "#F75341" }
+
+# : }}}
+
+
+# : Picker {{{
+
+[pick]
+border   = { fg = "#917E6B" }
+active   = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+inactive = { fg = "#FCE8C3" }
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+border   = { fg = "#917E6B" }
+title    = { fg = "#FBB829" }
+value    = { fg = "#FCE8C3" }
+selected = { fg = "#FCE8C3", bg = "#3B3935" }
+
+# : }}}
+
+
+# : Completion {{{
+
+[cmp]
+border   = { fg = "#917E6B" }
+active   = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+inactive = { fg = "#FCE8C3" }
+
+# : }}}
+
+
+# : Task manager {{{
+
+[tasks]
+border  = { fg = "#917E6B" }
+title   = { fg = "#FBB829" }
+hovered = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+
+# : }}}
+
+
+# : Help menu {{{
+
+[help]
+border  = { fg = "#917E6B" }
+chord   = { fg = "#2BE4D0" }
+action  = { fg = "#FCE8C3" }
+hovered = { fg = "#FCE8C3", bg = "#3B3935", bold = true }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#0AAEB3" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#2BE4D0", bold = true },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#2BE4D0", underline = true },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#68A8E4", italic = true },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#917E6B" },
+	# Special file
+	{ url = "*", is = "orphan", fg = "#F75341", italic = true },
+	{ url = "*", is = "link", fg = "#2BE4D0", italic = true },
+	{ url = "*", is = "exec", fg = "#98BC37", bold = true },
+	# Dummy file
+	{ url = "*", is = "dummy", fg = "#FCE8C3", bg = "#EF2F27" },
+	{ url = "*/", is = "dummy", fg = "#FCE8C3", bg = "#EF2F27" },
+	# Fallback
+	{ url = "*/", fg = "#2C78BF" },
+	{ url = "*", fg = "#FCE8C3" },
+]
+
+# : }}}
+
+
+# : Icons {{{
+
+[icon]
+dirs = [
+	{ name = ".config", text = "\ue5fc", fg = "#FBB829" },
+	{ name = ".git", text = "\ue5fb", fg = "#68A8E4" },
+	{ name = ".github", text = "\ue5fd", fg = "#68A8E4" },
+	{ name = ".npm", text = "\ue5fa", fg = "#68A8E4" },
+	{ name = "Desktop", text = "\uf108", fg = "#68A8E4" },
+	{ name = "Development", text = "\ue70c", fg = "#68A8E4" },
+	{ name = "Documents", text = "\uf401", fg = "#68A8E4" },
+	{ name = "Downloads", text = "\uf498", fg = "#68A8E4" },
+	{ name = "Library", text = "\ueb9c", fg = "#68A8E4" },
+	{ name = "Movies", text = "\uf447", fg = "#68A8E4" },
+	{ name = "Music", text = "\uf025", fg = "#68A8E4" },
+	{ name = "Pictures", text = "\ue244", fg = "#68A8E4" },
+	{ name = "Public", text = "\uf42b", fg = "#68A8E4" },
+	{ name = "Videos", text = "\uf447", fg = "#68A8E4" },
+]
+conds = [
+	# Special files
+	{ if = "orphan", text = "\uf127", fg = "#F75341" },
+	{ if = "link", text = "\uf481", fg = "#2BE4D0" },
+	{ if = "block", text = "\uf0c9", fg = "#FBB829" },
+	{ if = "char", text = "\uf1c0", fg = "#FED06E" },
+	{ if = "fifo", text = "\uf1d1", fg = "#E02C6D" },
+	{ if = "sock", text = "\uf1e4", fg = "#E02C6D" },
+	{ if = "sticky", text = "\uf08d", fg = "#0AAEB3" },
+	{ if = "dummy", text = "\uf057", fg = "#EF2F27" },
+
+	# Fallback
+	{ if = "dir & hovered", text = "\ue5fe", fg = "#68A8E4" },
+	{ if = "dir", text = "\ue5ff", fg = "#2C78BF" },
+	{ if = "exec", text = "\uf489", fg = "#98BC37" },
+	{ if = "!dir", text = "\uf15b", fg = "#FCE8C3" },
+]
+
+# : }}}
